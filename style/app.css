@@ -1,0 +1,226 @@
+@font-face {
+    src: url(../font/Vazir-Black.ttf) format("truetype");
+    font-family: "Black";
+}
+
+@font-face {
+    src: url(../font/Vazir-Light.ttf) format("truetype");
+    font-family: "light";
+}
+
+*,
+*::before,
+*::after {
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(45deg, #6911cb, #3360f2);
+    font-family: "light";
+}
+
+.container {
+    background: #f8f9fa;
+    margin: 40px auto;
+    border-radius: 50px;
+    width: 70%;
+    height: auto;
+    box-shadow: 2px 2px 20px #00000080;
+    margin-bottom: 100px;
+
+}
+
+header {
+    text-align: center;
+    padding: 5px;
+    border-radius: 45px 45px 0px 0px;
+    background: linear-gradient(90deg, #6911cb, #3360f2);
+    /* background: linear-gradient(90deg, #4776E6, #8E54E9); */
+    color: #fff;
+}
+
+main {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap-reverse;
+    justify-content: space-between;
+    padding: 20px;
+    margin-top: 50px;
+    gap: 20px;
+}
+
+.user_task {
+    width: 80%;
+    height: 50px;
+    padding: 25px;
+    border: 2px solid #00000080;
+    border-radius: 10px;
+    transition: all linear 200ms;
+    font-family: "light";
+    font-size: 18px;
+}
+
+
+.user_task::placeholder {
+    color: #000000db;
+    font-family: "light";
+    font-size: 18px;
+}
+
+.user_task:focus {
+    border: 2px solid #3360f2;
+    outline: none;
+}
+
+.addBtn {
+    width: 140px;
+    height: 55px;
+    border-radius: 10px;
+    color: #fff;
+    border: none;
+    background: linear-gradient(90deg, #6911cb, #3360f2);
+    font-family: "Black";
+    font-size: 18px;
+    transition: all linear 200ms;
+}
+
+.addBtn:hover {
+    transform: translateY(-1px);
+    box-shadow: 1px 1px 10px #00000080;
+}
+
+footer {
+    margin-top: 25px;
+}
+
+.footer_title {
+    padding: 15px 30px;
+    border-bottom: 2px solid #3360f2;
+    border-top: 2px solid #3360f2;
+}
+
+.boxToDo {
+    padding: 20px 0px;
+}
+
+.ToDoList {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding: 0px 50px;
+}
+
+.boxToDo_item {
+    list-style-type: none;
+    padding: 20px 50px 20px 50px;
+    border-radius: 100px;
+    background: #fff;
+    border-left: 5px solid #3360f2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all linear 200ms;
+
+}
+
+.boxToDo_item_time {
+    font-size: 15px;
+}
+
+.boxToDo_item_li {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.boxToDo_item_btn {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.btn_icon_delete {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    margin-left: 20px;
+}
+
+.btn_icon_check {
+    width: 40px;
+    cursor: pointer;
+    margin-left: 20px;
+}
+
+.btn_icon_retern {
+    width: 25px;
+    height: 25px;
+    cursor: pointer;
+    margin-left: 25px;
+    margin-right: 10px;
+}
+
+.audio_btn {
+    background: transparent;
+    border: none;
+    font-size: 24px;
+    opacity: 0.9;
+    cursor: pointer;
+    margin-left: 20px;
+}
+
+.ToDoList_title {
+    margin: 0 auto;
+    font-size: 40px;
+    color: #828282;
+}
+
+@media only screen and (max-width:1200px) {
+    .container {
+        min-width: 90%;
+
+    }
+}
+
+@media only screen and (max-width:965px) {
+    .container {
+        min-width: 100%;
+    }
+}
+
+@media only screen and (max-width:870px) {
+    .addBtn {
+        width: 100%;
+    }
+
+    .user_task {
+        width: 100%;
+    }
+
+    .ToDoList {
+        padding: 0px;
+    }
+}
+
+@media only screen and (max-width:370px) {
+    .boxToDo_item {
+        padding: 10px 25px 25px 25px;
+    }
+
+    .btn_icon_delete {
+        width: 15px;
+        height: 15px;
+    }
+
+    .btn_icon_check {
+        width: 30px;
+    }
+
+    .boxToDo_item_li {
+        font-size: 18px;
+    }
+
+    .boxToDo_item_time {
+        font-size: 16px;
+    }
+}
